@@ -16,10 +16,10 @@
             "language": "C",
             "license": "NOASSERTION",
             "last_commit": "2026-11-07T00:46:49Z",
-            "open_issues": 654,
+            "open_issues": 655,
             "owner": "ish-app",
             "repo": "ish",
-            "stars": 20799,
+            "stars": 20808,
             "topics": [
               "emulator",
               "hacktoberfest",
@@ -45,7 +45,7 @@
             "open_issues": 16,
             "owner": "majd",
             "repo": "ipatool",
-            "stars": 12510,
+            "stars": 12521,
             "topics": [
               "apple",
               "appstore",
@@ -85,7 +85,7 @@
             "open_issues": 203,
             "owner": "meta",
             "repo": "idb",
-            "stars": 5435,
+            "stars": 5436,
             "topics": []
           },
           "first_seen": "2026-08-28T07:03:06.119Z"
@@ -127,7 +127,7 @@
             "open_issues": 106,
             "owner": "AloneMonkey",
             "repo": "frida-ios-dump",
-            "stars": 4017,
+            "stars": 4019,
             "topics": [
               "decrypted",
               "dumpdecrypted",
@@ -154,7 +154,7 @@
             "open_issues": 43,
             "owner": "KJCracks",
             "repo": "Clutch",
-            "stars": 3831,
+            "stars": 3832,
             "topics": []
           },
           "first_seen": "2026-08-28T07:03:06.119Z"
@@ -288,7 +288,7 @@
             "open_issues": 849,
             "owner": "libimobiledevice",
             "repo": "libimobiledevice",
-            "stars": 8391,
+            "stars": 8397,
             "topics": [
               "c",
               "ios",
@@ -315,7 +315,7 @@
             "open_issues": 123,
             "owner": "DanTheMan827",
             "repo": "ios-app-signer",
-            "stars": 6349,
+            "stars": 6350,
             "topics": []
           },
           "first_seen": "2026-08-28T07:03:06.119Z"
@@ -332,11 +332,11 @@
             "id": 146060123,
             "language": "Go",
             "license": "MIT",
-            "last_commit": "2026-11-28T02:00:42Z",
-            "open_issues": 9,
+            "last_commit": "2026-11-29T03:16:07Z",
+            "open_issues": 10,
             "owner": "blacktop",
             "repo": "ipsw",
-            "stars": 3965,
+            "stars": 3967,
             "topics": [
               "apple",
               "class-dump",
@@ -376,7 +376,7 @@
             "open_issues": 340,
             "owner": "libimobiledevice",
             "repo": "idevicerestore",
-            "stars": 2038,
+            "stars": 2041,
             "topics": [
               "c",
               "firmware",
@@ -464,7 +464,7 @@
             "open_issues": 63,
             "owner": "libimobiledevice",
             "repo": "ifuse",
-            "stars": 1036,
+            "stars": 1037,
             "topics": [
               "afc",
               "c",
@@ -576,7 +576,7 @@
             "open_issues": 22,
             "owner": "libimobiledevice",
             "repo": "libideviceactivation",
-            "stars": 373,
+            "stars": 374,
             "topics": [
               "activation",
               "c",
@@ -626,11 +626,11 @@
             "id": 35610263,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-28T02:55:53Z",
-            "open_issues": 38,
+            "last_commit": "2026-11-29T00:02:29Z",
+            "open_issues": 39,
             "owner": "nowsecure",
             "repo": "r2frida",
-            "stars": 1458,
+            "stars": 1459,
             "topics": [
               "android-security",
               "dynamic-analysis",
@@ -713,11 +713,11 @@
             "id": 1209966933,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-28T04:28:54Z",
-            "open_issues": 1082,
+            "last_commit": "2026-11-29T03:05:33Z",
+            "open_issues": 1112,
             "owner": "morluto",
             "repo": "rea",
-            "stars": 481314,
+            "stars": 482368,
             "topics": [
               "agent-skills",
               "ai",
@@ -759,7 +759,7 @@
             "open_issues": 7,
             "owner": "MobSF",
             "repo": "Mobile-Security-Framework-MobSF",
-            "stars": 22368,
+            "stars": 22379,
             "topics": [
               "android-security",
               "api-testing",
@@ -908,7 +908,7 @@
             "open_issues": 58,
             "owner": "sensepost",
             "repo": "objection",
-            "stars": 9543,
+            "stars": 9541,
             "topics": [
               "android",
               "framework",
@@ -938,7 +938,7 @@
             "open_issues": 1,
             "owner": "Impact-I",
             "repo": "reFlutter",
-            "stars": 2814,
+            "stars": 2815,
             "topics": [
               "bugbounty",
               "mobile-security",
@@ -1083,7 +1083,7 @@
             "open_issues": 27,
             "owner": "Nightbringer21",
             "repo": "fridump",
-            "stars": 864,
+            "stars": 863,
             "topics": []
           },
           "first_seen": "2026-08-28T07:03:06.119Z"
@@ -1222,7 +1222,7 @@
             "open_issues": 2,
             "owner": "z3n70",
             "repo": "Frida-Script-Runner",
-            "stars": 387,
+            "stars": 386,
             "topics": [
               "android",
               "android-security",
@@ -1359,7 +1359,7 @@
                 "open_issues": 13,
                 "owner": "nowsecure",
                 "repo": "frida-cycript",
-                "stars": 399,
+                "stars": 398,
                 "topics": [
                   "cylang",
                   "dsl",
@@ -1446,7 +1446,7 @@
                 "open_issues": 7,
                 "owner": "MobSF",
                 "repo": "Mobile-Security-Framework-MobSF",
-                "stars": 22368,
+                "stars": 22379,
                 "topics": [
                   "android-security",
                   "api-testing",
@@ -1514,7 +1514,7 @@
                 "open_issues": 5,
                 "owner": "Ch0pin",
                 "repo": "medusa",
-                "stars": 2377,
+                "stars": 2376,
                 "topics": [
                   "android",
                   "android-malware",
@@ -1660,7 +1660,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T04:54:55.905Z",
+    "last_updated": "2026-11-29T03:54:29.824Z",
     "original_repository_info": {
       "archived": false,
       "description": "A collection of iOS tools designed for security purposes.",
