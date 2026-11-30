@@ -4,9 +4,9 @@
 
 ### Helpful Tools
 
-* [ish](https://github.com/ish-app/ish) ⭐ 20,808 | 🐛 655 | 🌐 C | 📅 2026-11-07. A project to get a Linux shell running on iOS, using usermode x86 emulation and syscall translation.
+* [ish](https://github.com/ish-app/ish) ⭐ 20,815 | 🐛 656 | 🌐 C | 📅 2026-11-07. A project to get a Linux shell running on iOS, using usermode x86 emulation and syscall translation.
 
-* [ipatool](https://github.com/majd/ipatool) ⭐ 12,521 | 🐛 16 | 🌐 Go | 📅 2026-11-17
+* [ipatool](https://github.com/majd/ipatool) ⭐ 12,531 | 🐛 16 | 🌐 Go | 📅 2026-11-17
 
 * [idb-facebook](https://github.com/facebook/idb/) ⭐ 5,436 | 🐛 203 | 🌐 Swift | 📅 2026-11-28. Tool for replacing WebDriverAgent.
 
@@ -48,21 +48,21 @@
 
 ### [libimobiledevice](https://libimobiledevice.org/)
 
-* [libimobiledevice](https://github.com/libimobiledevice/libimobiledevice) ⭐ 8,397 | 🐛 849 | 🌐 C | 📅 2026-11-25 A library to communicate with services on iOS devices using native protocols.
+* [libimobiledevice](https://github.com/libimobiledevice/libimobiledevice) ⭐ 8,398 | 🐛 849 | 🌐 C | 📅 2026-11-25 A library to communicate with services on iOS devices using native protocols.
 
 * [ios-app-signer](https://github.com/DanTheMan827/ios-app-signer) ⭐ 6,350 | 🐛 123 | 🌐 Objective-C | 📅 2026-09-17 This is an app for OS X that can (re)sign apps and bundle them into ipa files that are ready to be installed on an iOS device.
 
-* [ipsw](https://github.com/blacktop/ipsw) ⭐ 3,967 | 🐛 10 | 🌐 Go | 📅 2026-11-29. iOS/macOS Research Swiss Army Knife
+* [ipsw](https://github.com/blacktop/ipsw) ⭐ 3,969 | 🐛 11 | 🌐 Go | 📅 2026-11-30. iOS/macOS Research Swiss Army Knife
 
-* [idevicerestore](https://github.com/libimobiledevice/idevicerestore) ⭐ 2,041 | 🐛 340 | 🌐 C | 📅 2026-11-27 A command-line application to restore firmware files to iOS devices.
+* [idevicerestore](https://github.com/libimobiledevice/idevicerestore) ⭐ 2,042 | 🐛 340 | 🌐 C | 📅 2026-11-27 A command-line application to restore firmware files to iOS devices.
 
 * [usbmuxd](https://github.com/libimobiledevice/usbmuxd) ⭐ 1,806 | 🐛 104 | 🌐 C | 📅 2026-11-25 A socket daemon to multiplex connections from and to iOS devices.
 
 * [ideviceinstaller](https://github.com/libimobiledevice/ideviceinstaller) ⭐ 1,482 | 🐛 68 | 🌐 C | 📅 2025-10-30 A command-line application to manage apps and app archives on iOS devices.
 
-* [ifuse](https://github.com/libimobiledevice/ifuse) ⭐ 1,037 | 🐛 63 | 🌐 C | 📅 2026-04-22 A fuse filesystem implementation to access the contents of iOS devices.
+* [ifuse](https://github.com/libimobiledevice/ifuse) ⭐ 1,038 | 🐛 63 | 🌐 C | 📅 2026-04-22 A fuse filesystem implementation to access the contents of iOS devices.
 
-* [libusbmuxd](https://github.com/libimobiledevice/libusbmuxd) ⭐ 693 | 🐛 23 | 🌐 C | 📅 2026-11-25 A client library for applications to handle usbmux protocol connections with iOS devices.
+* [libusbmuxd](https://github.com/libimobiledevice/libusbmuxd) ⭐ 694 | 🐛 23 | 🌐 C | 📅 2026-11-25 A client library for applications to handle usbmux protocol connections with iOS devices.
 
 * [libirecovery](https://github.com/libimobiledevice/libirecovery) ⭐ 669 | 🐛 37 | 🌐 C | 📅 2026-11-25 The libirecovery library allows communication with iBoot/iBSS of iOS devices via USB.
 
@@ -108,7 +108,7 @@
 
 ### nowsecure tools
 
-* [r2frida](https://github.com/nowsecure/r2frida) ⭐ 1,459 | 🐛 39 | 🌐 TypeScript | 📅 2026-11-29 Radare2 and Frida better together.
+* [r2frida](https://github.com/nowsecure/r2frida) ⭐ 1,459 | 🐛 37 | 🌐 TypeScript | 📅 2026-11-29 Radare2 and Frida better together.
 
 * [node-applesing](https://github.com/nowsecure/node-applesign) ⭐ 487 | 🐛 3 | 🌐 TypeScript | 📅 2026-11-20 NodeJS module and commandline utility for re-signing iOS applications (IPA files).
 
@@ -120,8 +120,8 @@
 
 ## Static Analysis
 
-* [REA](https://github.com/morluto/rea) ⭐ 482,368 | 🐛 1,112 | 🌐 TypeScript | 📅 2026-11-29 - Local CLI and MCP server for inspecting Mach-O binaries, including architecture and hardening flags.
-* [jtool.ELF64](https://github.com/MobSF/Mobile-Security-Framework-MobSF/blob/master/mobsf/StaticAnalyzer/tools/ios/jtool.ELF64) ⭐ 22,379 | 🐛 7 | 🌐 Python | 📅 2026-11-25
+* [REA](https://github.com/morluto/rea) ⭐ 483,593 | 🐛 1,113 | 🌐 TypeScript | 📅 2026-11-30 - Local CLI and MCP server for inspecting Mach-O binaries, including architecture and hardening flags.
+* [jtool.ELF64](https://github.com/MobSF/Mobile-Security-Framework-MobSF/blob/master/mobsf/StaticAnalyzer/tools/ios/jtool.ELF64) ⭐ 22,388 | 🐛 7 | 🌐 Python | 📅 2026-11-25
 * [apfs-fuse](https://github.com/sgan81/apfs-fuse) ⭐ 2,171 | 🐛 133 | 🌐 C++ | 📅 2024-08-13
 * [Mara Framework](https://github.com/xtiankisutsa/MARA_Framework) ⭐ 673 | 🐛 3 | 🌐 Python | 📅 2019-07-26
 * [DyldExtractor](https://github.com/arandomdev/DyldExtractor) ⚠️ Archived
@@ -136,7 +136,7 @@
 
 ## Dynamic Analysis
 
-* [objection](https://github.com/sensepost/objection) ⭐ 9,541 | 🐛 58 | 🌐 Python | 📅 2026-10-27 objection is a runtime mobile exploration toolkit, powered by Frida, built to help you assess the security posture of your mobile applications, without needing a jailbreak.
+* [objection](https://github.com/sensepost/objection) ⭐ 9,544 | 🐛 58 | 🌐 Python | 📅 2026-10-27 objection is a runtime mobile exploration toolkit, powered by Frida, built to help you assess the security posture of your mobile applications, without needing a jailbreak.
 
 * [reFlutter](https://github.com/Impact-I/reFlutter) ⭐ 2,815 | 🐛 1 | 🌐 Python | 📅 2026-10-24. reFlutter.
 
@@ -177,9 +177,9 @@
 
 ### Framework
 
-* [MobSf](https://github.com/MobSF/Mobile-Security-Framework-MobSF) ⭐ 22,379 | 🐛 7 | 🌐 Python | 📅 2026-11-25
+* [MobSf](https://github.com/MobSF/Mobile-Security-Framework-MobSF) ⭐ 22,388 | 🐛 7 | 🌐 Python | 📅 2026-11-25
 * [RMS-Runtime-Mobile-Security](https://github.com/m0bilesecurity/RMS-Runtime-Mobile-Security) ⭐ 3,154 | 🐛 12 | 🌐 JavaScript | 📅 2026-10-12
-* [Medusa](https://github.com/Ch0pin/medusa) ⭐ 2,376 | 🐛 5 | 🌐 Python | 📅 2026-11-25. Binary instrumentation framework based on FRIDA
+* [Medusa](https://github.com/Ch0pin/medusa) ⭐ 2,378 | 🐛 5 | 🌐 Python | 📅 2026-11-25. Binary instrumentation framework based on FRIDA
 * [pirogue](https://pts-project.org/). Mobile device forensics & digital investigation.
 
 ***
@@ -223,4 +223,4 @@
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
