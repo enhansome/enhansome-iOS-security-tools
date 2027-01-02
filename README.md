@@ -4,27 +4,27 @@
 
 ### Helpful Tools
 
-* [ish](https://github.com/ish-app/ish) ⭐ 20,828 | 🐛 657 | 🌐 C | 📅 2026-11-07. A project to get a Linux shell running on iOS, using usermode x86 emulation and syscall translation.
+* [ish](https://github.com/ish-app/ish) ⭐ 20,967 | 🐛 661 | 🌐 C | 📅 2026-12-07. A project to get a Linux shell running on iOS, using usermode x86 emulation and syscall translation.
 
-* [ipatool](https://github.com/majd/ipatool) ⭐ 12,563 | 🐛 19 | 🌐 Go | 📅 2026-11-17
+* [ipatool](https://github.com/majd/ipatool) ⭐ 13,011 | 🐛 9 | 🌐 Go | 📅 2026-12-30
 
-* [idb-facebook](https://github.com/facebook/idb/) ⭐ 5,439 | 🐛 204 | 🌐 Swift | 📅 2026-12-02. Tool for replacing WebDriverAgent.
+* [idb-facebook](https://github.com/facebook/idb/) ⭐ 5,477 | 🐛 192 | 🌐 Swift | 📅 2026-12-29. Tool for replacing WebDriverAgent.
 
 * [WebDriverAgent](https://github.com/facebookarchive/WebDriverAgent) ⚠️ Archived. Archive.
 
-* [frida-ios-dump](https://github.com/AloneMonkey/frida-ios-dump) ⭐ 4,025 | 🐛 106 | 🌐 Python | 📅 2026-11-02 Pull a decrypted IPA from a jailbroken device
+* [frida-ios-dump](https://github.com/AloneMonkey/frida-ios-dump) ⭐ 4,055 | 🐛 106 | 🌐 Python | 📅 2026-11-02 Pull a decrypted IPA from a jailbroken device
 
-* [Clutch](https://github.com/KJCracks/Clutch) ⭐ 3,832 | 🐛 43 | 🌐 Objective-C | 📅 2024-11-15. Clutch is a high-speed iOS decryption tool. Clutch supports the iPhone, iPod Touch, and iPad as well as all iOS version, architecture types, and most binaries. Clutch is meant only for educational purposes and security research.
+* [Clutch](https://github.com/KJCracks/Clutch) ⭐ 3,832 | 🐛 44 | 🌐 Objective-C | 📅 2024-11-15. Clutch is a high-speed iOS decryption tool. Clutch supports the iPhone, iPod Touch, and iPad as well as all iOS version, architecture types, and most binaries. Clutch is meant only for educational purposes and security research.
 
-* [bagbak](https://github.com/ChiChou/bagbak) ⭐ 1,510 | 🐛 6 | 🌐 TypeScript | 📅 2026-09-29. Yet another frida based iOS dumpdecrypted. Also decrypts app extensions
+* [bagbak](https://github.com/ChiChou/bagbak) ⭐ 1,518 | 🐛 3 | 🌐 TypeScript | 📅 2026-12-21. Yet another frida based iOS dumpdecrypted. Also decrypts app extensions
 
-* [Keychain-Dumper](https://github.com/ptoomey3/Keychain-Dumper) ⭐ 1,429 | 🐛 19 | 🌐 Objective-C | 📅 2024-08-15
+* [Keychain-Dumper](https://github.com/ptoomey3/Keychain-Dumper) ⭐ 1,432 | 🐛 20 | 🌐 Objective-C | 📅 2024-08-15
 
-* [idb](https://github.com/dmayer/idb) ⭐ 954 | 🐛 36 | 🌐 Ruby | 📅 2023-03-25
+* [idb](https://github.com/dmayer/idb) ⭐ 955 | 🐛 36 | 🌐 Ruby | 📅 2023-03-25
 
 * [ipainstaller](https://github.com/autopear/ipainstaller) ⭐ 262 | 🐛 12 | 🌐 C | 📅 2018-07-03. The IPA can also be directly installed on the iOS device via the command line with ipainstaller
 
-* [imobax](https://github.com/Siguza/imobax) ⭐ 203 | 🐛 2 | 🌐 C | 📅 2022-05-28. The iOS Mobile Backup Xtractor.
+* [imobax](https://github.com/Siguza/imobax) ⭐ 206 | 🐛 2 | 🌐 C | 📅 2022-05-28. The iOS Mobile Backup Xtractor.
 
 * [itms-services](https://www.npmjs.com/package/itms-services) Getting the IPA File from an OTA Distribution Link
 
@@ -48,27 +48,27 @@
 
 ### [libimobiledevice](https://libimobiledevice.org/)
 
-* [libimobiledevice](https://github.com/libimobiledevice/libimobiledevice) ⭐ 8,410 | 🐛 850 | 🌐 C | 📅 2026-11-25 A library to communicate with services on iOS devices using native protocols.
+* [libimobiledevice](https://github.com/libimobiledevice/libimobiledevice) ⭐ 8,473 | 🐛 841 | 🌐 C | 📅 2026-12-20 A library to communicate with services on iOS devices using native protocols.
 
-* [ios-app-signer](https://github.com/DanTheMan827/ios-app-signer) ⭐ 6,350 | 🐛 123 | 🌐 Objective-C | 📅 2026-09-17 This is an app for OS X that can (re)sign apps and bundle them into ipa files that are ready to be installed on an iOS device.
+* [ios-app-signer](https://github.com/DanTheMan827/ios-app-signer) ⭐ 6,358 | 🐛 125 | 🌐 Objective-C | 📅 2026-09-17 This is an app for OS X that can (re)sign apps and bundle them into ipa files that are ready to be installed on an iOS device.
 
-* [ipsw](https://github.com/blacktop/ipsw) ⭐ 4,029 | 🐛 12 | 🌐 Go | 📅 2026-12-02. iOS/macOS Research Swiss Army Knife
+* [ipsw](https://github.com/blacktop/ipsw) ⭐ 4,113 | 🐛 12 | 🌐 Go | 📅 2027-01-01. iOS/macOS Research Swiss Army Knife
 
-* [idevicerestore](https://github.com/libimobiledevice/idevicerestore) ⭐ 2,047 | 🐛 341 | 🌐 C | 📅 2026-11-27 A command-line application to restore firmware files to iOS devices.
+* [idevicerestore](https://github.com/libimobiledevice/idevicerestore) ⭐ 2,085 | 🐛 402 | 🌐 C | 📅 2026-12-03 A command-line application to restore firmware files to iOS devices.
 
-* [usbmuxd](https://github.com/libimobiledevice/usbmuxd) ⭐ 1,809 | 🐛 105 | 🌐 C | 📅 2026-11-25 A socket daemon to multiplex connections from and to iOS devices.
+* [usbmuxd](https://github.com/libimobiledevice/usbmuxd) ⭐ 1,824 | 🐛 17 | 🌐 C | 📅 2027-01-02 A socket daemon to multiplex connections from and to iOS devices.
 
-* [ideviceinstaller](https://github.com/libimobiledevice/ideviceinstaller) ⭐ 1,483 | 🐛 68 | 🌐 C | 📅 2025-10-30 A command-line application to manage apps and app archives on iOS devices.
+* [ideviceinstaller](https://github.com/libimobiledevice/ideviceinstaller) ⭐ 1,492 | 🐛 68 | 🌐 C | 📅 2027-01-02 A command-line application to manage apps and app archives on iOS devices.
 
-* [ifuse](https://github.com/libimobiledevice/ifuse) ⭐ 1,038 | 🐛 63 | 🌐 C | 📅 2026-04-22 A fuse filesystem implementation to access the contents of iOS devices.
+* [ifuse](https://github.com/libimobiledevice/ifuse) ⭐ 1,045 | 🐛 62 | 🌐 C | 📅 2027-01-01 A fuse filesystem implementation to access the contents of iOS devices.
 
-* [libusbmuxd](https://github.com/libimobiledevice/libusbmuxd) ⭐ 694 | 🐛 23 | 🌐 C | 📅 2026-11-25 A client library for applications to handle usbmux protocol connections with iOS devices.
+* [libusbmuxd](https://github.com/libimobiledevice/libusbmuxd) ⭐ 696 | 🐛 26 | 🌐 C | 📅 2026-11-25 A client library for applications to handle usbmux protocol connections with iOS devices.
 
-* [libirecovery](https://github.com/libimobiledevice/libirecovery) ⭐ 670 | 🐛 37 | 🌐 C | 📅 2026-11-25 The libirecovery library allows communication with iBoot/iBSS of iOS devices via USB.
+* [libirecovery](https://github.com/libimobiledevice/libirecovery) ⭐ 675 | 🐛 3 | 🌐 C | 📅 2026-12-30 The libirecovery library allows communication with iBoot/iBSS of iOS devices via USB.
 
-* [libplist](https://github.com/libimobiledevice/libplist) ⭐ 644 | 🐛 34 | 🌐 C | 📅 2026-11-26 A small portable C library to handle Apple Property List files in binary or XML format.
+* [libplist](https://github.com/libimobiledevice/libplist) ⭐ 648 | 🐛 0 | 🌐 C | 📅 2027-01-02 A small portable C library to handle Apple Property List files in binary or XML format.
 
-* [libideviceactivation](https://github.com/libimobiledevice/libideviceactivation) ⭐ 374 | 🐛 22 | 🌐 C | 📅 2025-09-07 A library to manage the activation process of Apple iOS devices.
+* [libideviceactivation](https://github.com/libimobiledevice/libideviceactivation) ⭐ 380 | 🐛 20 | 🌐 C | 📅 2026-12-05 A library to manage the activation process of Apple iOS devices.
 
 * [ldid2](https://github.com/xerub/ldid) ⭐ 118 | 🐛 2 | 🌐 C++ | 📅 2020-11-29
 
@@ -108,7 +108,7 @@
 
 ### nowsecure tools
 
-* [r2frida](https://github.com/nowsecure/r2frida) ⭐ 1,460 | 🐛 39 | 🌐 TypeScript | 📅 2026-12-02 Radare2 and Frida better together.
+* [r2frida](https://github.com/nowsecure/r2frida) ⭐ 1,471 | 🐛 44 | 🌐 TypeScript | 📅 2026-12-30 Radare2 and Frida better together.
 
 * [node-applesing](https://github.com/nowsecure/node-applesign) ⭐ 487 | 🐛 3 | 🌐 TypeScript | 📅 2026-11-20 NodeJS module and commandline utility for re-signing iOS applications (IPA files).
 
@@ -116,17 +116,17 @@
 
 ### ioscontrol
 
-* [ios-deploy](https://github.com/ios-control/ios-deploy) ⭐ 3,640 | 🐛 45 | 🌐 Objective-C | 📅 2024-06-24 Install and debug iOS apps from the command line. Designed to work on un-jailbroken devices (Requirement - MacOs)
+* [ios-deploy](https://github.com/ios-control/ios-deploy) ⭐ 3,640 | 🐛 43 | 🌐 Objective-C | 📅 2026-12-09 Install and debug iOS apps from the command line. Designed to work on un-jailbroken devices (Requirement - MacOs)
 
 ## Static Analysis
 
-* [REA](https://github.com/morluto/rea) ⭐ 487,102 | 🐛 1,177 | 🌐 TypeScript | 📅 2026-12-02 - Local CLI and MCP server for inspecting Mach-O binaries, including architecture and hardening flags.
-* [jtool.ELF64](https://github.com/MobSF/Mobile-Security-Framework-MobSF/blob/master/mobsf/StaticAnalyzer/tools/ios/jtool.ELF64) ⭐ 22,411 | 🐛 7 | 🌐 Python | 📅 2026-12-02
-* [apfs-fuse](https://github.com/sgan81/apfs-fuse) ⭐ 2,173 | 🐛 133 | 🌐 C++ | 📅 2024-08-13
+* [REA](https://github.com/morluto/rea) ⭐ 519,643 | 🐛 1,128 | 🌐 TypeScript | 📅 2026-12-30 - Local CLI and MCP server for inspecting Mach-O binaries, including architecture and hardening flags.
+* [jtool.ELF64](https://github.com/MobSF/Mobile-Security-Framework-MobSF/blob/master/mobsf/StaticAnalyzer/tools/ios/jtool.ELF64) ⭐ 22,658 | 🐛 20 | 🌐 Python | 📅 2026-12-23
+* [apfs-fuse](https://github.com/sgan81/apfs-fuse) ⭐ 2,176 | 🐛 136 | 🌐 C++ | 📅 2024-08-13
 * [Mara Framework](https://github.com/xtiankisutsa/MARA_Framework) ⭐ 673 | 🐛 3 | 🌐 Python | 📅 2019-07-26
 * [DyldExtractor](https://github.com/arandomdev/DyldExtractor) ⚠️ Archived
 * [Ghidra](https://ghidra-sre.org/)
-  * [Ghidra-script](https://github.com/ghidraninja/ghidra_scripts) ⭐ 1,186 | 🐛 12 | 🌐 YARA | 📅 2020-10-07
+  * [Ghidra-script](https://github.com/ghidraninja/ghidra_scripts) ⭐ 1,189 | 🐛 12 | 🌐 YARA | 📅 2020-10-07
 * [Cutter](https://cutter.re/)
 * [Radare2](https://rada.re/n/)
 * Hooper
@@ -136,33 +136,33 @@
 
 ## Dynamic Analysis
 
-* [objection](https://github.com/sensepost/objection) ⭐ 9,546 | 🐛 58 | 🌐 Python | 📅 2026-10-27 objection is a runtime mobile exploration toolkit, powered by Frida, built to help you assess the security posture of your mobile applications, without needing a jailbreak.
+* [objection](https://github.com/sensepost/objection) ⭐ 9,586 | 🐛 64 | 🌐 Python | 📅 2026-10-27 objection is a runtime mobile exploration toolkit, powered by Frida, built to help you assess the security posture of your mobile applications, without needing a jailbreak.
 
-* [reFlutter](https://github.com/Impact-I/reFlutter) ⭐ 2,824 | 🐛 1 | 🌐 Python | 📅 2026-10-24. reFlutter.
+* [reFlutter](https://github.com/Impact-I/reFlutter) ⭐ 2,831 | 🐛 1 | 🌐 Python | 📅 2026-12-21. reFlutter.
 
 * [appmon](https://github.com/dpnishant/appmon) ⚠️ Archived. AppMon is an automated framework for monitoring and tampering system API calls of native macOS, iOS and android apps. It is based on Frida. [Documentation](https://dpnishant.github.io/appmon/).
 
-* [Grapefruit](https://github.com/ChiChou/grapefruit) ⭐ 1,417 | 🐛 10 | 🌐 TypeScript | 📅 2026-11-24 Grapefruit: Runtime Application Instruments for iOS.
+* [Grapefruit](https://github.com/ChiChou/grapefruit) ⭐ 1,434 | 🐛 8 | 🌐 TypeScript | 📅 2027-01-01 Grapefruit: Runtime Application Instruments for iOS.
 
-* [frida-ios-hook](https://github.com/noobpk/frida-ios-hook) ⭐ 1,197 | 🐛 3 | 🌐 JavaScript | 📅 2026-05-05. A script that helps you trace classes, functions, and modify the return values of methods on iOS platform.
+* [frida-ios-hook](https://github.com/noobpk/frida-ios-hook) ⭐ 1,199 | 🐛 3 | 🌐 JavaScript | 📅 2026-05-05. A script that helps you trace classes, functions, and modify the return values of methods on iOS platform.
 
-* [frida-ios-hook](https://github.com/noobpk/frida-ios-hook) ⭐ 1,197 | 🐛 3 | 🌐 JavaScript | 📅 2026-05-05. A tool that helps you easy trace classes, functions, and modify the return values of methods on iOS platform.
+* [frida-ios-hook](https://github.com/noobpk/frida-ios-hook) ⭐ 1,199 | 🐛 3 | 🌐 JavaScript | 📅 2026-05-05. A tool that helps you easy trace classes, functions, and modify the return values of methods on iOS platform.
 
-* [fridump](https://github.com/Nightbringer21/fridump) ⭐ 863 | 🐛 27 | 🌐 Python | 📅 2024-08-07. A universal memory dumper using Frida.
+* [fridump](https://github.com/Nightbringer21/fridump) ⭐ 866 | 🐛 27 | 🌐 Python | 📅 2024-08-07. A universal memory dumper using Frida.
 
 * [introspy-iOS](https://github.com/iSECPartners/Introspy-iOS) ⭐ 739 | 🐛 20 | 🌐 Objective-C | 📅 2016-10-26 Blackbox tool to help understand what an iOS application is doing at runtime and assist in the identification of potential security issues.
 
-* [iOS-Tagent](https://github.com/AirtestProject/iOS-Tagent) ⭐ 723 | 🐛 146 | 🌐 Objective-C | 📅 2025-12-03. iOS-Tagent is a project based on facebook WebDriverAgent and intend to fit Airtest Project.
+* [iOS-Tagent](https://github.com/AirtestProject/iOS-Tagent) ⭐ 724 | 🐛 146 | 🌐 Objective-C | 📅 2025-12-03. iOS-Tagent is a project based on facebook WebDriverAgent and intend to fit Airtest Project.
 
-* [iOS-Debug-Hacks](https://github.com/aozhimin/iOS-Debug-Hacks) ⭐ 682 | 🐛 1 | 📅 2017-09-29
+* [iOS-Debug-Hacks](https://github.com/aozhimin/iOS-Debug-Hacks) ⭐ 683 | 🐛 1 | 📅 2017-09-29
 
 * [Fastbot\_iOS](https://github.com/bytedance/Fastbot_iOS) ⚠️ Archived Fastbot is a model-based testing tool for modeling GUI transitions to discover app stability problems. It combines machine learning and reinforcement learning techniques to assist discovery in a more intelligent way.
 
-* [Frida-Mobile-Scripts](https://github.com/m0bilesecurity/Frida-Mobile-Scripts) ⭐ 440 | 🐛 0 | 🌐 JavaScript | 📅 2021-08-10 Collection of useful FRIDA Mobile Scripts
+* [Frida-Mobile-Scripts](https://github.com/m0bilesecurity/Frida-Mobile-Scripts) ⭐ 443 | 🐛 0 | 🌐 JavaScript | 📅 2021-08-10 Collection of useful FRIDA Mobile Scripts
 
-* [Frida-Script-Runner](https://github.com/z3n70/Frida-Script-Runner) ⭐ 386 | 🐛 2 | 🌐 JavaScript | 📅 2026-08-15. Frida Script Runner v1.3 is a versatile web-based tool designed for Android and iOS penetration testing purposes.
+* [Frida-Script-Runner](https://github.com/z3n70/Frida-Script-Runner) ⭐ 391 | 🐛 2 | 🌐 JavaScript | 📅 2026-12-25. Frida Script Runner v1.3 is a versatile web-based tool designed for Android and iOS penetration testing purposes.
 
-* [rvi\_capture](https://github.com/gh2o/rvi_capture) ⭐ 221 | 🐛 2 | 🌐 Python | 📅 2024-03-26. rvictl for Linux and Windows: capture packets sent/received by iOS devices. A utility to create packet capture dumps from iOS devices; useful for debugging network activity via Wireshark.
+* [rvi\_capture](https://github.com/gh2o/rvi_capture) ⭐ 222 | 🐛 2 | 🌐 Python | 📅 2024-03-26. rvictl for Linux and Windows: capture packets sent/received by iOS devices. A utility to create packet capture dumps from iOS devices; useful for debugging network activity via Wireshark.
 
 * [Fridax](https://github.com/NorthwaveSecurity/fridax) ⭐ 182 | 🐛 9 | 🌐 JavaScript | 📅 2023-04-04. Fridax enables you to read variables and intercept/hook functions in Xamarin/Mono JIT and AOT compiled iOS/Android applications.
 
@@ -177,9 +177,9 @@
 
 ### Framework
 
-* [MobSf](https://github.com/MobSF/Mobile-Security-Framework-MobSF) ⭐ 22,411 | 🐛 7 | 🌐 Python | 📅 2026-12-02
-* [RMS-Runtime-Mobile-Security](https://github.com/m0bilesecurity/RMS-Runtime-Mobile-Security) ⭐ 3,157 | 🐛 12 | 🌐 JavaScript | 📅 2026-10-12
-* [Medusa](https://github.com/Ch0pin/medusa) ⭐ 2,378 | 🐛 5 | 🌐 Python | 📅 2026-12-02. Binary instrumentation framework based on FRIDA
+* [MobSf](https://github.com/MobSF/Mobile-Security-Framework-MobSF) ⭐ 22,658 | 🐛 20 | 🌐 Python | 📅 2026-12-23
+* [RMS-Runtime-Mobile-Security](https://github.com/m0bilesecurity/RMS-Runtime-Mobile-Security) ⭐ 3,166 | 🐛 12 | 🌐 JavaScript | 📅 2026-10-12
+* [Medusa](https://github.com/Ch0pin/medusa) ⭐ 2,395 | 🐛 5 | 🌐 Python | 📅 2026-12-22. Binary instrumentation framework based on FRIDA
 * [pirogue](https://pts-project.org/). Mobile device forensics & digital investigation.
 
 ***
@@ -196,8 +196,8 @@
 
 ## Resources and Tutorial
 
-* [RE-iOS-Apps](https://github.com/ivRodriguezCA/RE-iOS-Apps) ⭐ 2,923 | 🐛 2 | 📅 2024-04-17
-* [iOS-Reverse-Engineering](https://github.com/GhidraEnjoyr/iOS-Reverse-Engineering) ⭐ 289 | 🐛 0 | 📅 2024-08-01
+* [RE-iOS-Apps](https://github.com/ivRodriguezCA/RE-iOS-Apps) ⭐ 2,930 | 🐛 2 | 📅 2024-04-17
+* [iOS-Reverse-Engineering](https://github.com/GhidraEnjoyr/iOS-Reverse-Engineering) ⭐ 292 | 🐛 0 | 📅 2024-08-01
 * [ios-frida-objection-cheat-sheet](https://www.virtuesecurity.com/kb/ios-frida-objection-pentesting-cheat-sheet/)
 * [ios-Swift Anti-Jailbreak Bypass with Frida](https://syrion.me/blog/ios-swift-antijailbreak-bypass-frida/)
 * [iOS-Bypass-Jailbreak](https://philkeeble.com/ios/reverse-engineering/iOS-Bypass-Jailbreak/)
@@ -207,13 +207,13 @@
 
 ## iOS Forenscics
 
-* [ios\_forensics\_suite](https://github.com/piotrbania/ios_forensics_suite) ⭐ 70 | 🐛 0 | 🌐 HTML | 📅 2024-10-25
+* [ios\_forensics\_suite](https://github.com/piotrbania/ios_forensics_suite) ⭐ 72 | 🐛 0 | 🌐 HTML | 📅 2024-10-25
 
 ***
 
 ## CTF with iOS app
 
-* [awesome-mobile-ctf](https://github.com/xtiankisutsa/awesome-mobile-CTF) ⭐ 1,169 | 🐛 1 | 📅 2022-06-26
+* [awesome-mobile-ctf](https://github.com/xtiankisutsa/awesome-mobile-CTF) ⭐ 1,171 | 🐛 1 | 📅 2022-06-26
 * [NCC-CON-2018](https://ch1kpee.com/2018/01/08/ncc-con-2018-ios-ctf-solutions/)
 * [ios-ctf](https://www.ivrodriguez.com/mobile-ctf/)
 * [Walkthrough of an iOS CTF](https://www.optiv.com/explore-optiv-insights/source-zero/walkthrough-ios-ctf)
@@ -223,4 +223,4 @@
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2027-01-02._
